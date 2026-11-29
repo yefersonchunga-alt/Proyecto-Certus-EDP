@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="utf-8"/>
+        <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+        <meta content="Conoce la propuesta educativa de la Escuela Peruana de Parrilleros." name="description"/>
+        <title>Inscripciones y contacto | Escuela Peruana de Parrilleros</title>
+        <link href="css/estilos.css" rel="stylesheet"/>
+    </head>
+    <body>
+        <header class="cabecera">
+            <div class="contenedor barra">
+                <a class="marca" href="index.html">
+                    EDP
+                    <span>
+                        Escuela Peruana
+                        <br/>
+                        de Parrilleros
+                    </span>
+                </a>
+                <nav aria-label="Navegación principal">
+                    <ul>
+                        <li>
+                            <a href="index.html">Inicio</a>
+                        </li>
+                        <li>
+                            <a href="nosotros.html">Nosotros</a>
+                        </li>
+                        <li>
+                            <a href="cursos.html">Cursos y talleres</a>
+                        </li>
+                        <li>
+                            <a href="calendario.html">Calendario</a>
+                        </li>
+                        <li>
+                            <a aria-current="page" class="activo" href="inscripciones.html">Inscripciones</a>
+                        </li>
+                    </ul>
+                </nav>
+            </div>
+        </header>
+        <main>
+            <section class="contenedor bloque">
+                <p class="etiqueta">DA EL PRIMER PASO</p>
+                <h1>Inscripciones y contacto</h1>
+                <div class="dos-columnas">
+                    <form aria-describedby="aviso-formulario" class="formulario">
+                        <p class="aviso" id="aviso-formulario">Formulario de demostración: no envía ni guarda datos. Utiliza datos ficticios.</p>
+                        <label for="nombre">Nombres y apellidos</label>
+                        <input autocomplete="name" id="nombre" name="nombre" required="" type="text"/>
+                        <label for="correo">Correo electrónico</label>
+                        <input autocomplete="email" id="correo" name="correo" required="" type="email"/>
+                        <label for="telefono">Teléfono</label>
+                        <input autocomplete="tel" id="telefono" name="telefono" type="tel"/>
+                        <label for="curso">Curso de interés</label>
+                        <select id="curso" name="curso" required="">
+                            <option value="">Selecciona un curso</option>
+                            <option value="Gastronomía en Brasas">Gastronomía en Brasas</option>
+                            <option value="Taller Parrillero Aficionado">Taller Parrillero Aficionado</option>
+                            <option value="La Ruta del Fuego">La Ruta del Fuego</option>
+                            <option value="Taller Navideño">Taller Navideño</option>
+                            <option value="Taller de Hamburguesas Artesanales">Taller de Hamburguesas Artesanales</option>
+                            <option value="Cilindro y Caja China">Cilindro y Caja China</option>
+                            <option value="Pescados y Mariscos a la Brasa">Pescados y Mariscos a la Brasa</option>
+                            <option value="Gestión de Negocios Parrilleros">Gestión de Negocios Parrilleros</option>
+                        </select>
+                        <button class="boton" disabled="" type="button">Enviar solicitud</button>
+                    </form>
+                    <aside class="contacto">
+                        <h2>Conversemos</h2>
+                        <p>¿Tienes dudas sobre nuestros cursos y talleres?</p>
+                        <p>Ubicación: Lima, Perú.</p>
+                        <p>WhatsApp, dirección y redes: pendientes de confirmar.</p>
+                    </aside>
+                </div>
+            </section>
+        </main>
+        <footer class="pie">
+            <div class="contenedor barra">
+                <p>Escuela Peruana de Parrilleros</p>
+                <p>Proyecto académico CERTUS · AA1</p>
+            </div>
+        </footer>
+    </body>
+</html>
